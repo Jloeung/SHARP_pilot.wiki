@@ -1,4 +1,4 @@
-Open Field and Whisker Nuisance protocol (v2)
+# Open Field and Whisker Nuisance protocol (v2)
 
 Written 5/29/2025 Noah Milman (v1); edited 6/15/2026 Jasmine Loeung (v2)
 
@@ -8,15 +8,15 @@ Experimental parameters to hold constant:
 1. Days post injection (dpi), ideally this protocol is done after a social investigation recording, so between 3-6 dpi
 1. Animal handling – use a glass cup to place animals in the open field arena 
 
-Equipment needed
-1. Medassociates Open field box (sensory beam parameters: height of sensor beam 1 (one hole, 2 ½ inches), height of sensory beam 2 (5 holes, 4 inches to top))
+## Equipment needed
+1. MedAssociates Open field box (sensory beam parameters: height of sensor beam 1 (one hole, 2 ½ inches), height of sensory beam 2 (5 holes, 4 inches to top))
 1. Fusion software (version 6), with experiment set for 5 phases of 20 min trials (20 min open field, 5 min sham session, trial 1 (5min), trial 2 (5min), trial 3 (5min), plus buffer time (~3min).
 1. Go pro camera facing open field box with experimenter’s hand/stick in frame throughout box’s space. Only need to record Whisker Nuisance (WN) portion of experiment (20min)
 1. Surgical sticks (two connected lengthwise with tape)
 1. Easily accessible/visible stopwatch/timer to know when to start each trial
 1. 70% ethanol for cleaning the box and a glass cup to pick up and transfer animals
 
-Resources/Original protocols:
+## Resources/Original protocols:
 
 A.	[Biol Protocol 2019](https://pubmed.ncbi.nlm.nih.gov/33654838/)
 Useful for general setup and scoring of behavior (note duration varies from our protocol) 
@@ -48,6 +48,7 @@ Proposed Protocol (est. total time for 4 animals with one experimenter: 3hr 15 m
 
 <img width="1028" height="474" alt="image" src="https://github.com/user-attachments/assets/ce3d2770-b702-47b5-857e-691e408514e6" />
 
+## Adapted Protocol
 
 1. Set up Fusion and open field box(es) according to saved Fusion file and go pro with appropriate field of view.
 1. Clean box thoroughly with 70% ethanol, including sidewalls.
